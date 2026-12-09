@@ -695,3 +695,17 @@
  .editorial-detail .about-story h2{margin-bottom:28px}
 }
 @media(min-width:768px) and (max-width:1279px){.home .profile .wo{column-gap:28px}.home .wo__mark{font-size:88px}.home .wo__mark::before{width:72px;height:72px;top:20px}}
+
+/* I-ZEN project: editorial diagram, not a screenshot. */
+.home .izen-flow{grid-column:1/8;border:1px solid var(--c-cream-30);border-radius:6px;padding:clamp(22px,4vw,52px)}
+.home .izen-flow>.label,.home .izen-flow li span{color:var(--c-yellow)}
+.home .izen-flow ol{list-style:none;margin:16px 0 0;padding:0}
+.home .izen-flow li{display:flex;gap:16px;padding:14px 0;border-top:1px solid var(--c-cream-30)}
+.home .izen-flow li span{font-family:var(--f-en);font-size:.8em}
+@media(max-width:767px){.home .izen-flow{margin-bottom:28px}}
+
+.izen-app-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(8px,2vw,20px);max-width:660px;margin:24px 0}.izen-app-gallery img{width:100%;height:auto;border-radius:12px}
+
+.case-page .project-invitation{display:flex;align-items:center;gap:20px;width:fit-content;max-width:100%;margin:22px 0 0;padding:16px 23px;border:1px solid currentColor;border-radius:6px;text-decoration:none}.case-page .project-invitation:hover,.case-page .project-invitation:focus-visible{box-shadow:0 0 0 2px currentColor}.case-page .project-invitation__icon{display:flex;flex:none}.case-page .project-invitation strong,.case-page .project-invitation small{display:block}.case-page .project-invitation small{margin-top:4px}
+
+.case-page .project-screen-demo{margin:20px 0 0;max-width:420px}.case-page .project-screen-demo video{display:block;width:min(100%,390px);height:auto;background:#182e49;border-radius:10px}.case-page .project-screen-demo figcaption{margin-top:12px}
